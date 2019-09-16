@@ -1,1 +1,1 @@
-Feel free to comment at https://github.com/EdizonTN/ROYALOHM.lplib/issues
+Feel free to [comment] (../../issues)
